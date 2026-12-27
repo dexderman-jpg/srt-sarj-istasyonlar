@@ -1,0 +1,41 @@
+name: Gece güncellemesi
+
+on:
+  schedule:
+    # Her gece 04:17, Türkiye saati. Tam saat başı GitHub yoğun olur, seçilmedi.
+    - cron: "17 4 * * *"
+      timezone: "Europe/Istanbul"
+  workflow_dispatch:
+    inputs:
+      yalniz:
+        description: "Yalnız bu lisanslar (boşlukla ayır). Boşsa bütün ağlar."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gece
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Betiğin testleri
+        run: python3 test_guncelle.py > /dev/null
+      - name: Listeyi EPDK'dan yenile
+        env:
+          YALNIZ: ${{ inputs.yalniz }}
+        run: python3 guncelle.py ${YALNIZ:+--yalniz $YALNIZ}
+      - name: Değiştiyse kaydet
+        run: |
+          git add istasyonlar.json durum.json
+          git diff --cached --quiet && { echo "Değişiklik yok"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Liste $(TZ=Europe/Istanbul date +%F)"
+          git pull -q --rebase
+          git push -q

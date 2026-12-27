@@ -19,6 +19,11 @@
   "son": "2026-12-27",
   "az": 0
  },
+ "ECON": {
+  "istasyon": 12,
+  "son": "2026-12-27",
+  "az": 0
+ },
  "En Yakıt": {
   "istasyon": 344,
   "son": "2026-12-27",
@@ -80,7 +85,7 @@
   "az": 0
  },
  "Shell Recharge": {
-  "istasyon": 159,
+  "istasyon": 155,
   "son": "2026-12-27",
   "az": 0
  },

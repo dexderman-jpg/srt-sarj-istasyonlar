@@ -9,8 +9,18 @@
   "son": "2026-12-27",
   "az": 0
  },
+ "B-Charge": {
+  "istasyon": 31,
+  "son": "2026-12-27",
+  "az": 0
+ },
  "Beefull": {
   "istasyon": 130,
+  "son": "2026-12-27",
+  "az": 0
+ },
+ "CheckPoint": {
+  "istasyon": 46,
   "son": "2026-12-27",
   "az": 0
  },
@@ -34,8 +44,23 @@
   "son": "2026-12-27",
   "az": 0
  },
+ "FastGo": {
+  "istasyon": 41,
+  "son": "2026-12-27",
+  "az": 0
+ },
  "Hızzlan": {
   "istasyon": 48,
+  "son": "2026-12-27",
+  "az": 0
+ },
+ "Lumicle": {
+  "istasyon": 61,
+  "son": "2026-12-27",
+  "az": 0
+ },
+ "MyCharge": {
+  "istasyon": 56,
   "son": "2026-12-27",
   "az": 0
  },
@@ -85,7 +110,7 @@
   "az": 0
  },
  "Shell Recharge": {
-  "istasyon": 155,
+  "istasyon": 159,
   "son": "2026-12-27",
   "az": 0
  },
@@ -106,6 +131,11 @@
  },
  "Tunçmatik": {
   "istasyon": 138,
+  "son": "2026-12-27",
+  "az": 0
+ },
+ "Turuncu": {
+  "istasyon": 24,
   "son": "2026-12-27",
   "az": 0
  },

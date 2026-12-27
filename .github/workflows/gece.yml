@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Betiğin testleri
         run: python3 test_guncelle.py > /dev/null
       - name: Listeyi EPDK'dan yenile

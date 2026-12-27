@@ -285,13 +285,17 @@ def main():
         sys.exit("::error::Lisansların yarısından çoğu yanıt vermedi, dosyalar değiştirilmedi.")
     brands, skipped = {}, collections.Counter()
     rows = [r for r in (convert(d, brands, skipped) for d in data) if r]
-    wrong = misplaced(rows)
-    for i in sorted(wrong):
-        print("konumu adresiyle uyuşmuyor, alınmadı:", rows[i][1], "|", rows[i][6], rows[i][3:5])
-    skipped["konumu yanlış"] = len(wrong)
-    new = read_list({"brands": list(brands), "rows": [r for i, r in enumerate(rows) if i not in wrong]})
+    new = read_list({"brands": list(brands), "rows": rows})
     before_file = load(OUT, {})
     old = read_list(before_file)
+    # Konum denetimi çevredeki istasyonlara bakar; yanıt vermeyen ağların eldeki kayıtları da çevreye katılır.
+    fresh = [r for rows in new.values() for r in rows.values()]
+    around = [r for b in failed for no, r in old.get(b, {}).items() if no not in new.get(b, {})]
+    wrong = [fresh[i] for i in sorted(misplaced(fresh + around)) if i < len(fresh)]
+    for r in wrong:
+        print("konumu adresiyle uyuşmuyor, alınmadı:", r[1], "|", r[6], r[3:5])
+        del new[r[2]][r[0]]
+    skipped["konumu yanlış"] = len(wrong)
     networks, status = merge(old, new, failed, load(STATE, {}), day)
     before, total = sum(map(len, old.values())), sum(map(len, networks.values()))
     print(f"{len(data)} kayıt geldi, atlanan: {dict(skipped)}. Liste: {before} -> {total} istasyon, {len(networks)} ağ, yanıt vermeyen lisans: {len(errors)}")

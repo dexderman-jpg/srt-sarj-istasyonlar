@@ -62,6 +62,24 @@ class Test(unittest.TestCase):
             one = self.run_main({"11828/00127": self.raw("11828/00127", 101, 1)}, ["--yalniz", "11828/00127"])
             self.assertEqual(len(one["rows"]), 3_501)
 
+    def test_partial_run_judges_places_against_the_whole_list(self):
+        """Bir ağ tek başına sorulunca çevresi boş görünür; doğru istasyon yanlış sayılıp atılmamalı."""
+        no = "11828/00127"
+        with tempfile.TemporaryDirectory() as d:
+            g.OUT, g.STATE = os.path.join(d, "l.json"), os.path.join(d, "d.json")
+            self.run_main({n: self.raw(n, 100, 1 + 1_000 * i) for i, n in enumerate(g.NAMES)})
+            # Beş Shell uzakta, biri öteki ağların yanında.
+            far = [{**s, "enlem": "36.6"} for s in self.raw(no, 6, 90_001)]
+            near = self.raw(no, 1, 90_100) + [{**s, "enlem": "41.5"} for s in self.raw(no, 1, 90_200)]
+            g.merge, keep = (lambda old, new, *a: (seen.update(new), keep(old, new, *a))[1]), g.merge
+            seen = {}
+            try:
+                self.run_main({no: far + near}, ["--yalniz", no])
+            finally:
+                g.merge = keep
+            self.assertIn(90_100, seen["Shell Recharge"])
+            self.assertNotIn(90_200, seen["Shell Recharge"])
+
 
 if __name__ == "__main__":
     unittest.main()

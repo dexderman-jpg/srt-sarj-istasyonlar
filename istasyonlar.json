@@ -1,4 +1,4 @@
-{"date":"2026-12-29","brands":["Aksa","Astor","B-Charge","Beefull","CheckPoint","D-Charge","ECON","En Yakıt","Eşarj","FastGo","Hızzlan","Lumicle","MyCharge","Neva Şarj","OnCharge","Otojet","Otopriz","Otowatt","Ovolt","Petrol Ofisi e-POwer","Powerşarj","RST","Shell Recharge","Solarşarj","Tesla Supercharger","Trugo","Tunçmatik","Turuncu","Voltrun","WAT","ZES","Zeplin","efish"],"rows":[
+{"date":"2026-12-30","brands":["Aksa","Astor","B-Charge","Beefull","CheckPoint","D-Charge","ECON","En Yakıt","Eşarj","FastGo","Hızzlan","Lumicle","MyCharge","Neva Şarj","OnCharge","Otojet","Otopriz","Otowatt","Ovolt","Petrol Ofisi e-POwer","Powerşarj","RST","Shell Recharge","Solarşarj","Tesla Supercharger","Trugo","Tunçmatik","Turuncu","Voltrun","WAT","ZES","Zeplin","efish"],"rows":[
 [8,"ZES - TŞOF Sivrihisar DC",30,39.4375,31.55941,"CCS:12:720","Kurşunlu Mahallesi Ankara-eskişehir Yolu 134. Km Sivrihisar / ESKİŞEHİR"],
 [9,"Ovolt - Büyükağa Petrol",18,38.46383,34.75158,"Type2:1:22","Camikebir Mahallesi Atatürk Caddesi No:56 Kaymaklı Kasabası Merkez / NEVŞEHİR"],
 [12,"Eşarj - Akbatı AVM, Esenyurt",8,41.05568,28.66703,"CCS:7:120;CHAdeMO:1:50;Type2:3:22","Sanayi Mahallesi 1655 Sokağı No:6 Esenyurt / İSTANBUL"],
@@ -1651,7 +1651,6 @@
 [4284,"B-Charge - Güngör Oto",2,41.00463,39.58397,"Type2:2:11","Yaylacık Mahallesi Düzköy Caddesi Akçaabat / TRABZON"],
 [4285,"Otowatt - Meşhur Altındağ Aspava",17,37.84278,27.85881,"Type2:1:22","Ata Mahallesi No:58 Merkez / AYDIN"],
 [4304,"MyCharge - Real House Otel",12,38.74371,35.52404,"Type2:1:22","Argıncık Mahallesi No:315 Kocasinan / KAYSERİ"],
-[4305,"MyCharge - Kartal Halı Saha Sosyal Tesisleri",12,38.71238,35.50249,"CCS:2:90","Gültepe Mahallesi Yapı Sanat Okulu Sokağı No:10/A Melikgazi / KAYSERİ"],
 [4312,"Powerşarj - Mutuna Zeytinyağı",20,36.68818,33.401,"CCS:2:180","Yapıntı Mahallesi Yapıntı Sokağı No:1 Mut / MERSİN"],
 [4314,"Powerşarj - İyaşPark AVM",20,37.78151,30.54739,"CCS:2:180","Bahçelievler Mahallesi Merkez / ISPARTA"],
 [4315,"Powerşarj - İyaş AVM Dinar",20,38.05645,30.14553,"CCS:2:180","Otogar Belediye Mahallesi Eski Denizli Caddesi Dinar / AFYONKARAHİSAR"],
@@ -2179,7 +2178,6 @@
 [6360,"Voltrun - Gardenya Özel Bakım Merkezi",28,38.0789,30.44105,"Type2:1:22","Namazgah Mahallesi . Caddesi No:13/2 Uluborlu / ISPARTA"],
 [6361,"Voltrun - Eldar Garden Hotel",28,36.65963,30.5548,"Type2:1:22","Cumhuriyet Mahallesi Ahu Uysal Caddesi No:24 Kemer / ANTALYA"],
 [6362,"Voltrun - Eldar Resort Hotel",28,36.65861,30.55531,"Type2:1:22","Cumhuriyet Mahallesi Ahu Uysal Caddesi No:24 Kemer / ANTALYA"],
-[6368,"Voltrun - Atirus AVM",28,41.0214,28.58397,"CCS:2:120","Fatih Mahallesi Rıza Küçükoğlu Paşa Caddesi No:40 Büyükçekmece / İSTANBUL"],
 [6379,"Eşarj - Ekin Otomotiv, Sakarya",8,40.73423,30.38033,"CCS:2:120","Hanlı Merkez Mahallesi D-100 Karayolu Caddesi No:312/1 Arifiye / SAKARYA"],
 [6380,"Eşarj - Ahsaray Otel, Aksaray",8,38.36499,34.00809,"CCS:2:90","Taşpazar Mahallesi E-90 Karayolu Caddesi No:1 Merkez / AKSARAY"],
 [6381,"Eşarj - Uçak Kardeşler, İzmir",8,38.17731,26.83139,"CCS:2:150","Tepecik Mahallesi Kuşadası Caddesi No:79 Seferihisar / İZMİR"],
@@ -7011,7 +7009,6 @@
 [19813,"En Yakıt - Olbamed Hastanesi",7,36.38346,33.94499,"CCS:2:180","Sarıcalar Mahallesi Desen Sokağı No:13 Silifke / MERSİN"],
 [19818,"Aksa - Renault Elif 2",0,41.32492,33.77501,"CCS:2:160;Type2:1:22","Kavacık Mahallesi Kavacık Sokağı No:41/1 Örencik Merkez / KASTAMONU"],
 [19820,"Neva Şarj - İskitler Döner Eskişehir Yolu",13,39.8819,32.6587,"CCS:2:120","Erler Mahallesi Seymenler Parkı Önü Park Fırın Yanı Etimesgut / ANKARA"],
-[19838,"Voltrun - Arslanlar Elektrik",28,41.14938,28.6387,"CCS:2:200","Hadımköy Mahallesi Turgut Reis Caddesi No:29/3 Arnavutköy / İSTANBUL"],
 [19852,"WAT - As Outlet",29,40.25695,29.06203,"CCS:2:180","Demirtaş Dumlupınar Mahallesi No:475 9.km Osmangazi / BURSA"],
 [19853,"WAT - Opet Acente Muratpaşa",29,36.90028,30.70678,"CCS:2:159","Etiler, Mahallesi Emrah Caddesi 852. Sokağı No:2 Muratpaşa / ANTALYA"],
 [19854,"WAT - Opet Thisun",29,36.20603,33.64787,"CCS:8:180","Yeşilovacık Mahallesi Yeşilovacık Caddesi No:53 Silifke / MERSİN"],
@@ -8640,5 +8637,6 @@
 [24802,"WAT - Opet Aytur",29,38.6844,35.2383,"CCS:2:180","Bahçelievler Mahallesi Garipsu İşyerleri Caddesi No:1 İncesu / KAYSERİ"],
 [24803,"Aksa - 3. İstanbul Moda Evleri",0,41.12581,28.78735,"CCS:4:160","Başakşehir Mahallesi No:7A Başakşehir / İSTANBUL"],
 [24806,"Trugo - Kekliktepe İş Merkezi",25,38.63147,39.25585,"CCS:2:180","Yeşilkuşak Mahallesi Diyarbakır Elazığ Yolu Caddesi No:180 Akçakiraz Merkez / ELAZIĞ"],
-[24822,"Tunçmatik - Crystal Kaymaklı",26,38.46321,34.74968,"Type2:2:22","Herikli Mahallesi Belediye Caddesi Bekirağa Sokağı No:114 Kaymaklı Merkez / NEVŞEHİR"]
+[24822,"Tunçmatik - Crystal Kaymaklı",26,38.46321,34.74968,"Type2:2:22","Herikli Mahallesi Belediye Caddesi Bekirağa Sokağı No:114 Kaymaklı Merkez / NEVŞEHİR"],
+[24845,"Otowatt - Forum Bornova Evleri",17,38.44291,27.20498,"CCS:2:40","Yeşilova Mahallesi 4032/6 Sokağı Bornova / İZMİR"]
 ]}

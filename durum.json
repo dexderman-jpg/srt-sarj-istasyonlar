@@ -1,6 +1,66 @@
 {
+ "360 Enerji": {
+  "istasyon": 38,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "3A": {
+  "istasyon": 8,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "5 Şarj": {
+  "istasyon": 215,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "AOS Technology": {
+  "istasyon": 135,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Aarcona": {
+  "istasyon": 36,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Acrobat": {
+  "istasyon": 10,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Acropol": {
+  "istasyon": 63,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Adze": {
+  "istasyon": 63,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Akmcharge": {
+  "istasyon": 29,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "Aksa": {
   "istasyon": 123,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Aktif Şarj": {
+  "istasyon": 7,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Arsima": {
+  "istasyon": 17,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Asplus": {
+  "istasyon": 95,
   "son": "2026-12-31",
   "az": 0
  },
@@ -9,13 +69,73 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Autoll": {
+  "istasyon": 18,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Autovolt": {
+  "istasyon": 37,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Avrupa Şarj": {
+  "istasyon": 19,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "B-Charge": {
   "istasyon": 31,
   "son": "2026-12-31",
   "az": 0
  },
+ "B-Force": {
+  "istasyon": 5,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "Beefull": {
-  "istasyon": 130,
+  "istasyon": 128,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Biogreen": {
+  "istasyon": 54,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Bladeco": {
+  "istasyon": 19,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Bölgem Mobilite": {
+  "istasyon": 24,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "CNS Şarj": {
+  "istasyon": 30,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "CTG Elektrik": {
+  "istasyon": 33,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "CV Charging Vehicles": {
+  "istasyon": 97,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Carbonage": {
+  "istasyon": 17,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Cavalier": {
+  "istasyon": 6,
   "son": "2026-12-31",
   "az": 0
  },
@@ -29,8 +149,83 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Doğuş Dijital Enerji": {
+  "istasyon": 29,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "E-Mod": {
+  "istasyon": 6,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "E4 Şarj": {
+  "istasyon": 30,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "ECON": {
   "istasyon": 12,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "ENH Şarj": {
+  "istasyon": 20,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "ERC Sistem": {
+  "istasyon": 29,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "EVC Charge": {
+  "istasyon": 22,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "EVSolt": {
+  "istasyon": 8,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Ecobox": {
+  "istasyon": 32,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Ecoconnect": {
+  "istasyon": 29,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Eka Enerji": {
+  "istasyon": 42,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Ekojet": {
+  "istasyon": 5,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Ekos": {
+  "istasyon": 38,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Ekoşarj": {
+  "istasyon": 15,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Elaris": {
+  "istasyon": 34,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Electrise": {
+  "istasyon": 36,
   "son": "2026-12-31",
   "az": 0
  },
@@ -39,8 +234,43 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Energy Enerjik": {
+  "istasyon": 21,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Enertürk": {
+  "istasyon": 29,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Epsis": {
+  "istasyon": 42,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Euroline": {
+  "istasyon": 1,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Evbee": {
+  "istasyon": 27,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Evroad": {
+  "istasyon": 45,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "Eşarj": {
-  "istasyon": 734,
+  "istasyon": 739,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "FZY Energy": {
+  "istasyon": 7,
   "son": "2026-12-31",
   "az": 0
  },
@@ -49,8 +279,108 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Fixcharge": {
+  "istasyon": 44,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Fortis Enerji": {
+  "istasyon": 5,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "G-Charge": {
+  "istasyon": 14,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "GSM Charge": {
+  "istasyon": 32,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Gel Dol": {
+  "istasyon": 31,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Gerilim Enerji": {
+  "istasyon": 18,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Getacharge": {
+  "istasyon": 49,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "GezCar": {
+  "istasyon": 15,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Gioev": {
+  "istasyon": 40,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Gotedygo": {
+  "istasyon": 42,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Green Science": {
+  "istasyon": 78,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Greendrive": {
+  "istasyon": 25,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Greenwatt": {
+  "istasyon": 45,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "Hızzlan": {
   "istasyon": 48,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Incharge": {
+  "istasyon": 13,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Interenergy": {
+  "istasyon": 21,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "K-Şarj": {
+  "istasyon": 143,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "KES": {
+  "istasyon": 30,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "KRN Enerji": {
+  "istasyon": 6,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Karbon Nötr Konya": {
+  "istasyon": 19,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Köfteci Yusuf": {
+  "istasyon": 12,
   "son": "2026-12-31",
   "az": 0
  },
@@ -59,8 +389,68 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "MEIS Charge": {
+  "istasyon": 16,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "MKS Şarj": {
+  "istasyon": 112,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Magic Line": {
+  "istasyon": 20,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Mehmetçik Enerji": {
+  "istasyon": 27,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Mercury": {
+  "istasyon": 12,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Miggo": {
+  "istasyon": 92,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Minus Energy": {
+  "istasyon": 24,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Mithra Pod": {
+  "istasyon": 28,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Monokon": {
+  "istasyon": 34,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Multi Force": {
+  "istasyon": 25,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "MyCharge": {
   "istasyon": 55,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "MyPower": {
+  "istasyon": 27,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Myzco": {
+  "istasyon": 12,
   "son": "2026-12-31",
   "az": 0
  },
@@ -69,8 +459,28 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Obişarj": {
+  "istasyon": 12,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Odeon Şarj": {
+  "istasyon": 5,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "OnCharge": {
   "istasyon": 245,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Orbit Enerji": {
+  "istasyon": 20,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Orkoşarj": {
+  "istasyon": 6,
   "son": "2026-12-31",
   "az": 0
  },
@@ -94,8 +504,48 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Oğultürk": {
+  "istasyon": 23,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "Petrol Ofisi e-POwer": {
   "istasyon": 55,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Pilstop": {
+  "istasyon": 10,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Pirim": {
+  "istasyon": 73,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Pleco": {
+  "istasyon": 22,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Plug&Drive": {
+  "istasyon": 37,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Pluginn": {
+  "istasyon": 20,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Power Elektronik": {
+  "istasyon": 26,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "PowerPay": {
+  "istasyon": 26,
   "son": "2026-12-31",
   "az": 0
  },
@@ -104,8 +554,43 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Promaster": {
+  "istasyon": 14,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Q Charge": {
+  "istasyon": 33,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Qopuz Energy": {
+  "istasyon": 15,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "QuikŞarj": {
+  "istasyon": 34,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "RST": {
   "istasyon": 53,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Royal": {
+  "istasyon": 28,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Rönesans Charger": {
+  "istasyon": 12,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Sepaş": {
+  "istasyon": 59,
   "son": "2026-12-31",
   "az": 0
  },
@@ -114,8 +599,53 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Sky World Solar": {
+  "istasyon": 30,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Solargize": {
+  "istasyon": 35,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "Solarşarj": {
   "istasyon": 56,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Solinved": {
+  "istasyon": 77,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Spectrum": {
+  "istasyon": 8,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Sunlight": {
+  "istasyon": 11,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Swapp": {
+  "istasyon": 17,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Tamşarj": {
+  "istasyon": 22,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Teknus": {
+  "istasyon": 23,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Telligrup": {
+  "istasyon": 12,
   "son": "2026-12-31",
   "az": 0
  },
@@ -124,8 +654,23 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "Toger": {
+  "istasyon": 98,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Tora": {
+  "istasyon": 51,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Tripy": {
+  "istasyon": 33,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "Trugo": {
-  "istasyon": 1449,
+  "istasyon": 1451,
   "son": "2026-12-31",
   "az": 0
  },
@@ -139,13 +684,83 @@
   "son": "2026-12-31",
   "az": 0
  },
+ "TÜVTÜRK": {
+  "istasyon": 51,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Türkşarj": {
+  "istasyon": 30,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "U-Şarj": {
+  "istasyon": 20,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Vale": {
+  "istasyon": 20,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Varr": {
+  "istasyon": 83,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Verdepunto": {
+  "istasyon": 18,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Vilampo": {
+  "istasyon": 10,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Vizyoneks": {
+  "istasyon": 29,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Voltgo": {
+  "istasyon": 88,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Volti": {
+  "istasyon": 39,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "Voltrun": {
   "istasyon": 345,
   "son": "2026-12-31",
   "az": 0
  },
+ "Voltup": {
+  "istasyon": 46,
+  "son": "2026-12-31",
+  "az": 0
+ },
  "WAT": {
   "istasyon": 546,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Wattarya": {
+  "istasyon": 51,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Wattreise": {
+  "istasyon": 13,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Windmark": {
+  "istasyon": 15,
   "son": "2026-12-31",
   "az": 0
  },
@@ -155,12 +770,82 @@
   "az": 0
  },
  "Zeplin": {
-  "istasyon": 173,
+  "istasyon": 174,
   "son": "2026-12-31",
   "az": 0
  },
  "efish": {
   "istasyon": 60,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "onLife": {
+  "istasyon": 52,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Çelikler Enerji": {
+  "istasyon": 20,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Önizşarj": {
+  "istasyon": 51,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "İ-Şarj": {
+  "istasyon": 71,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "ŞarjMatik": {
+  "istasyon": 68,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "ŞarjStop": {
+  "istasyon": 60,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Şarjed": {
+  "istasyon": 15,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Şarjen": {
+  "istasyon": 16,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Şarjlan": {
+  "istasyon": 20,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Şarjon": {
+  "istasyon": 69,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Şarjpark": {
+  "istasyon": 5,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Şarjplus": {
+  "istasyon": 27,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Şarjstart": {
+  "istasyon": 16,
+  "son": "2026-12-31",
+  "az": 0
+ },
+ "Şarjtak": {
+  "istasyon": 38,
   "son": "2026-12-31",
   "az": 0
  }

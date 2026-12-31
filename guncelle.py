@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""EPDK'nın açık servisindeki halka açık şarj istasyonları -> istasyonlar.json
+"""EPDK'nın açık servisindeki bütün halka açık şarj istasyonları -> istasyonlar.json
 
 Kaynak: https://apigateway.epdk.gov.tr/sarjIstasyonlari (kimlik istemez).
 Duyuru ve kullanım kılavuzu: epdk.gov.tr > Web Servisler Listesi > Enerji Dönüşüm Piyasası.
-SINIR (kılavuz): parametresiz sorgu saatte 1, parametreli sorgu dakikada 1. Ağlar lisans numarasıyla, iki dakika arayla
-tek tek sorulur. Sınırı aşmaya çalışma; servis yanıt vermezse eldeki liste kalır.
+SINIR (kılavuz): parametresiz sorgu saatte 1, parametreli sorgu dakikada 1. "hizmetSekli: HALKA_ACIK" tek sorguda bütün
+ağların halka açık istasyonlarını verir; yanıt gelmezse iki dakika arayla en çok üç kez daha sorulur. Sınırı aşmaya çalışma;
+servis yanıt vermezse eldeki liste kalır.
 
-    python3 guncelle.py                         # bütün ağları sorar (yaklaşık 75 dakika), dosyaları yazar
-    python3 guncelle.py --yalniz 11828/00127    # yalnız bu lisansları sorar, ötekilerin eldeki kaydı kalır
+    python3 guncelle.py                    # EPDK'ya sorar, dosyaları yazar
+    python3 guncelle.py --dosya yanit.json # kaydedilmiş bir yanıttan yazar
+
+Yeni bir ağ EPDK listesine girince kendiliğinden eklenir; okunur adı için NAMES'e satır eklenebilir.
 
 Kötü yanıt iyi listeyi bozamaz:
-- Yanıt vermeyen ağın eldeki istasyonları kalır.
 - İstasyon sayısı birden çok azalan ağın eldeki kaydı kalır; azalma üç gece sürerse yeni sayı kabul edilir.
 - Toplam sayı eldekinin yüzde 90'ının altına inerse hiçbir dosya yazılmaz.
 durum.json: ağ başına istasyon sayısı, son başarılı gün ve üst üste kaç gece az geldiği.
@@ -21,10 +23,12 @@ URL = "https://apigateway.epdk.gov.tr/sarjIstasyonlari/"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "istasyonlar.json")
 STATE = os.path.join(HERE, "durum.json")
+TRIES = 4
 GAP = 125  # saniye
 MIN_TOTAL = 3_000
 KEEP_TOTAL = 0.9
 LOW_NIGHTS = 3
+# Lisans numarası -> sürücünün tanıdığı ad. Shell gibi bazı ağların marka alanı boş ya da uzun tescil metnidir.
 LICENSES = """11828/00127 Shell Recharge
 11009-4/00008 ZES
 11009-3/00007 Trugo
@@ -59,7 +63,145 @@ LICENSES = """11828/00127 Shell Recharge
 12126-2/00144 CheckPoint
 11808-1/00125 ECON
 11430/00068 MyCharge
-11099-4/00022 Turuncu"""
+11099-4/00022 Turuncu
+11504-1/00074 5 Şarj
+11780-1/00124 K-Şarj
+11590-2/00091 AOS Technology
+12007-2/00136 MKS Şarj
+11590-6/00095 Toger
+11009-1/00009 CV Charging Vehicles
+12273-1/00160 Asplus
+11577-3/00088 Miggo
+11541-4/00081 Voltgo
+12273-2/00161 Varr
+11059-2/00016 Green Science
+13622-1/00212 Solinved
+11333-1/00053 Pirim
+11541-2/00079 İ-Şarj
+12007-3/00134 ŞarjMatik
+11032-1/00011 Şarjon
+11615-1/00096 Adze
+12244-1/00155 Acropol
+11206-2/00039 ŞarjStop
+13092-3/00204 Sepaş
+12613/00194 Biogreen
+11615-3/00098 onLife
+11630-1/00102 Önizşarj
+11699-3/00119 TÜVTÜRK
+11124-4/00029 Tora
+13192-1/00207 Wattarya
+11301-4/00051 Getacharge
+11206-1/00037 Voltup
+12434-1/00184 Evroad
+12023/00137 Fixcharge
+11301-2/00049 Epsis
+12048-1/00140 Gotedygo
+13514/00211 Eka Enerji
+11239-1/00040 Gioev
+11504-2/00075 Volti
+11686-1/00114 Ekos
+11365/00055 360 Enerji
+12326-4/00172 Şarjtak
+12298-3/00169 Plug&Drive
+13001/00200 Autovolt
+11938/00131 Electrise
+11392-1/00058 Aarcona
+11672-3/00113 Solargize
+11116-2/00025 Elaris
+11301-3/00050 Monokon
+13092-1/00203 QuikŞarj
+14868/00226 Greenwatt
+11099-2/00020 Greenwatt
+11541-3/00080 Tripy
+11124-2/00027 Q Charge
+12723-1/00197 CTG Elektrik
+11615-5/00101 GSM Charge
+11448-1/00069 Ecobox
+11893/00130 Gel Dol
+11672-1/00111 Türkşarj
+11504-4/00077 E4 Şarj
+12342-5/00180 Sky World Solar
+12220-1/00152 KES
+14183-2/00220 CNS Şarj
+11277-3/00046 ERC Sistem
+10985-4/00004 Enertürk
+11653-1/00106 Doğuş Dijital Enerji
+11124-3/00028 Vizyoneks
+10985-3/00002 Ecoconnect
+12825-1/00198 Akmcharge
+11255/00043 Multi Force
+11133-1/00031 Mithra Pod
+12326-2/00171 Royal
+11448-3/00071 Şarjplus
+12464-1/00186 Evbee
+12326-1/00174 MyPower
+12580-1/00193 Mehmetçik Enerji
+13923/00215 PowerPay
+11672-2/00112 Power Elektronik
+12126-3/00143 Greendrive
+11719-3/00122 Minus Energy
+11474-2/00073 Bölgem Mobilite
+11653-4/00109 Oğultürk
+14221/00222 Teknus
+11133-2/00032 Pleco
+11206-3/00038 EVC Charge
+13067-1/00201 Tamşarj
+11653-2/00107 Energy Enerjik
+14672/00224 Interenergy
+11615-6/00100 Magic Line
+11630-4/00105 Vale
+12204-1/00150 U-Şarj
+12244-2/00156 Pluginn
+12342-4/00179 Orbit Enerji
+13263/00209 Çelikler Enerji
+14040-2/00218 Şarjlan
+11333-2/00054 ENH Şarj
+11474-1/00072 Bladeco
+11577-2/00087 Karbon Nötr Konya
+12342-2/00182 Avrupa Şarj
+11163-2/00034 Verdepunto
+13325-1/00210 Gerilim Enerji
+13954/00216 Autoll
+11577-1/00086 Arsima
+11099-1/00019 Swapp
+11181-2/00036 Carbonage
+11686-2/00115 MEIS Charge
+12533/00191 Şarjen
+12565-1/00192 Şarjstart
+12273-3/00163 GezCar
+12185-2/00146 Ekoşarj
+13138-1/00205 Qopuz Energy
+14040-1/00217 Windmark
+13138-2/00206 Şarjed
+11504-3/00076 Promaster
+11392-4/00061 G-Charge
+11719-2/00121 Incharge
+12273-4/00162 Wattreise
+11630-3/00104 Köfteci Yusuf
+12034/00138 Obişarj
+12229-1/00154 Myzco
+12273-5/00164 Mercury
+11653-5/00110 Rönesans Charger
+12298-4/00170 Telligrup
+12326-3/00173 Sunlight
+11277-2/00045 Pilstop
+11277-1/00044 Vilampo
+12342-3/00183 Acrobat
+12194-1/00148 3A
+11116-1/00024 EVSolt
+12639-1/00195 Spectrum
+11392-3/00060 FZY Energy
+12496-1/00188 Aktif Şarj
+11808-2/00126 E-Mod
+11864/00128 Cavalier
+12675-1/00196 KRN Enerji
+14955/00228 Orkoşarj
+11590-4/00093 Fortis Enerji
+12342-6/00181 Ekojet
+12298-1/00165 B-Force
+13092-2/00202 Şarjpark
+13622-2/00213 Odeon Şarj
+14939-1/00227 Euroline"""
 NAMES = dict(line.split(" ", 1) for line in LICENSES.splitlines())
 NETWORKS = {"zes": "ZES", "trugo": "Trugo", "togg": "Trugo", "esarj": "Eşarj", "voltrun": "Voltrun", "sharz": "Sharz.net", "sharznet": "Sharz.net",
             "astor": "Astor", "astorsarj": "Astor", "wat": "WAT", "watmobilite": "WAT", "tesla": "Tesla Supercharger", "enyakit": "En Yakıt",
@@ -149,9 +291,10 @@ def convert(d, brands, skipped):
     raw = " ".join((d.get("marka") or "").split())
     brand = NAMES.get((d.get("sarjAgiIsletmecisiLisansNo") or "").replace("ŞH/", "").strip()) or NETWORKS.get(key(raw)) or title(raw) or title(d.get("sarjAgiIsletmecisiUnvan"))
     name = title(d.get("sarjIstasyonuAdi"))
-    for own, prefix in (("Shell Recharge", r"shell( recharge)?"), ("Petrol Ofisi e-POwer", r"(petrol ofisi|po)( e-?power)?")):
+    for own, prefix in (("Shell Recharge", r"shell( recharge)?"), ("Petrol Ofisi e-POwer", r"(petrol ofisi|po)( e-?power)?"),
+                        ("MyPower", r"\(?my ?power\)?")):
         if brand == own:
-            name = re.sub(rf"^{prefix}[\s\-–]+", "", name, flags=re.I)
+            name = re.sub(rf"^{prefix}([\s\-–]+|$)", "", name, flags=re.I)
     if not name:
         name = brand
     elif key(brand) not in key(name):
@@ -194,21 +337,21 @@ def misplaced(rows):
     return wrong
 
 
-def ask(no):
-    """Bir ağın bütün istasyonları. Boş liste de yanıttır; None: servis yanıt vermedi."""
-    for attempt in range(3):
+def ask():
+    """Bütün halka açık istasyonlar; None: servis yanıt vermedi."""
+    for attempt in range(TRIES):
         if attempt:
             time.sleep(GAP)
         try:
-            req = urllib.request.Request(URL, data=json.dumps({"lisansNo": "ŞH/" + no}).encode(), method="GET",
+            req = urllib.request.Request(URL, data=json.dumps({"hizmetSekli": "HALKA_ACIK"}).encode(), method="GET",
                                          headers={"Content-Type": "application/json", "User-Agent": "istasyon-listesi/1.0"})
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=180) as r:
                 answer = json.load(r)
-            if answer.get("statusCode") != 200:
-                raise ValueError(answer.get("message"))
-            return answer.get("data") or []
+            if answer.get("statusCode") != 200 or not answer.get("data"):
+                raise ValueError(answer.get("message") or "boş yanıt")
+            return answer["data"]
         except (OSError, ValueError, AttributeError) as e:
-            print(f"{no}: {e}", file=sys.stderr, flush=True)
+            print(f"{attempt + 1}. deneme: {e}", file=sys.stderr, flush=True)
     return None
 
 
@@ -220,16 +363,13 @@ def load(file, default):
         return default
 
 
-def merge(old, new, failed, state, day):
-    """old, new: {ağ: {no: satır}}; satırda ağ sırası yerine ağ adı durur. failed: yanıt vermeyen ağlar. Dönüş: birleşik liste ve durum."""
+def merge(old, new, state, day):
+    """old, new: {ağ: {no: satır}}; satırda ağ sırası yerine ağ adı durur. Dönüş: birleşik liste ve durum."""
     out, status = {}, {}
     for brand in sorted(set(old) | set(new)):
         before, now = old.get(brand, {}), new.get(brand, {})
         s = dict(state.get(brand) or {"son": "", "az": 0})
-        if brand in failed:
-            # Aynı adla iki lisans olabilir; gelen kayıtlar yenilenir, gelmeyenler kalır.
-            now = {**before, **now}
-        elif len(now) < 0.7 * len(before) and len(before) - len(now) >= 5 and s["az"] + 1 < LOW_NIGHTS:
+        if len(now) < 0.7 * len(before) and len(before) - len(now) >= 5 and s["az"] + 1 < LOW_NIGHTS:
             print(f"::warning::{brand}: {len(before)} istasyondan {len(now)} kaldı, eldeki kayıt korundu ({s['az'] + 1}. gece)")
             now, s["az"] = before, s["az"] + 1
         else:
@@ -263,46 +403,29 @@ def write_list(networks, day):
 
 
 def main():
-    numbers = list(NAMES)
-    if "--yalniz" in sys.argv:
-        numbers = sys.argv[sys.argv.index("--yalniz") + 1:]
     day = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date().isoformat()
-    data, failed = [], {NAMES[n] for n in NAMES if n not in numbers}
-    errors = []
-    for i, no in enumerate(numbers):
-        if i:
-            time.sleep(GAP)
-        answer = ask(no)
-        print(f"{i + 1}/{len(numbers)} {NAMES[no]} ({no}): {'yanıt yok' if answer is None else len(answer)}", flush=True)
-        if answer is None:
-            failed.add(NAMES[no])
-            errors.append(no)
-            if len(errors) >= 5 and len(errors) == i + 1:
-                sys.exit("::error::EPDK ilk beş sorguya da yanıt vermedi, dosyalar değiştirilmedi.")
-        else:
-            data += answer
-    if len(errors) > len(numbers) / 2:
-        sys.exit("::error::Lisansların yarısından çoğu yanıt vermedi, dosyalar değiştirilmedi.")
+    if "--dosya" in sys.argv:
+        data = load(sys.argv[sys.argv.index("--dosya") + 1], {}).get("data") or []
+    else:
+        data = ask()
+    if not data:
+        sys.exit("::error::EPDK yanıt vermedi, dosyalar değiştirilmedi.")
     brands, skipped = {}, collections.Counter()
     rows = [r for r in (convert(d, brands, skipped) for d in data) if r]
     new = read_list({"brands": list(brands), "rows": rows})
-    before_file = load(OUT, {})
-    old = read_list(before_file)
-    # Konum denetimi çevredeki istasyonlara bakar; yanıt vermeyen ağların eldeki kayıtları da çevreye katılır.
+    old = read_list(load(OUT, {}))
     fresh = [r for rows in new.values() for r in rows.values()]
-    around = [r for b in failed for no, r in old.get(b, {}).items() if no not in new.get(b, {})]
-    wrong = [fresh[i] for i in sorted(misplaced(fresh + around)) if i < len(fresh)]
+    wrong = [fresh[i] for i in sorted(misplaced(fresh))]
     for r in wrong:
         print("konumu adresiyle uyuşmuyor, alınmadı:", r[1], "|", r[6], r[3:5])
         del new[r[2]][r[0]]
     skipped["konumu yanlış"] = len(wrong)
-    networks, status = merge(old, new, failed, load(STATE, {}), day)
+    networks, status = merge(old, new, load(STATE, {}), day)
     before, total = sum(map(len, old.values())), sum(map(len, networks.values()))
-    print(f"{len(data)} kayıt geldi, atlanan: {dict(skipped)}. Liste: {before} -> {total} istasyon, {len(networks)} ağ, yanıt vermeyen lisans: {len(errors)}")
+    print(f"{len(data)} kayıt geldi, atlanan: {dict(skipped)}. Liste: {before} -> {total} istasyon, {len(networks)} ağ")
     if total < max(MIN_TOTAL, KEEP_TOTAL * before):
         sys.exit("::error::Liste beklenenden çok küçük, dosyalar değiştirilmedi.")
-    # Birkaç ağ sorulduysa listenin günü değişmez; o gün bütün liste içindir.
-    write_list(networks, before_file.get("date", day) if len(numbers) < len(NAMES) else day)
+    write_list(networks, day)
     with open(STATE, "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
         f.write("\n")

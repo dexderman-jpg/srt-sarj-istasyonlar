@@ -1,6 +1,6 @@
 # Türkiye şarj istasyonları listesi
 
-Halka açık elektrikli araç şarj istasyonları. Her gece EPDK'nın açık web servisinden kendiliğinden yenilenir.
+EPDK lisanslı bütün ağların halka açık elektrikli araç şarj istasyonları. Her gece EPDK'nın açık web servisinden kendiliğinden yenilenir.
 
 - **`istasyonlar.json`**: liste. `{"date", "brands", "rows": [[no, ad, ağ sırası, enlem, boylam, "CCS:2:180;Type2:1:22", adres], ...]}`. Sokette sıra: tür, adet, en yüksek güç (kW, 0: yazılmamış).
 - **`durum.json`**: ağ başına istasyon sayısı ve son başarılı gün.

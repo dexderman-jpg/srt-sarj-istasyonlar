@@ -4,8 +4,9 @@
 Kaynak: https://apigateway.epdk.gov.tr/sarjIstasyonlari (kimlik istemez).
 Duyuru ve kullanım kılavuzu: epdk.gov.tr > Web Servisler Listesi > Enerji Dönüşüm Piyasası.
 SINIR (kılavuz): parametresiz sorgu saatte 1, parametreli sorgu dakikada 1. "hizmetSekli: HALKA_ACIK" tek sorguda bütün
-ağların halka açık istasyonlarını verir; yanıt gelmezse iki dakika arayla en çok üç kez daha sorulur. Sınırı aşmaya çalışma;
-servis yanıt vermezse eldeki liste kalır.
+ağların halka açık istasyonlarını verir. 31 Aralık 2026'da bu sorgunun ardından birkaç dakika arayla yapılanlar 429 aldı;
+bu yüzden yanıt gelmezse bir saatten uzun arayla en çok iki kez daha sorulur. Sınırı aşmaya çalışma; servis yanıt vermezse
+eldeki liste kalır.
 
     python3 guncelle.py                    # EPDK'ya sorar, dosyaları yazar
     python3 guncelle.py --dosya yanit.json # kaydedilmiş bir yanıttan yazar
@@ -23,8 +24,8 @@ URL = "https://apigateway.epdk.gov.tr/sarjIstasyonlari/"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "istasyonlar.json")
 STATE = os.path.join(HERE, "durum.json")
-TRIES = 4
-GAP = 125  # saniye
+TRIES = 3
+GAP = 3_700  # saniye
 MIN_TOTAL = 3_000
 KEEP_TOTAL = 0.9
 LOW_NIGHTS = 3

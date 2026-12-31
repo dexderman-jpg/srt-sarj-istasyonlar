@@ -1,4 +1,4 @@
-{"date":"2026-12-30","brands":["Aksa","Astor","B-Charge","Beefull","CheckPoint","D-Charge","ECON","En Yakıt","Eşarj","FastGo","Hızzlan","Lumicle","MyCharge","Neva Şarj","OnCharge","Otojet","Otopriz","Otowatt","Ovolt","Petrol Ofisi e-POwer","Powerşarj","RST","Shell Recharge","Solarşarj","Tesla Supercharger","Trugo","Tunçmatik","Turuncu","Voltrun","WAT","ZES","Zeplin","efish"],"rows":[
+{"date":"2026-12-31","brands":["Aksa","Astor","B-Charge","Beefull","CheckPoint","D-Charge","ECON","En Yakıt","Eşarj","FastGo","Hızzlan","Lumicle","MyCharge","Neva Şarj","OnCharge","Otojet","Otopriz","Otowatt","Ovolt","Petrol Ofisi e-POwer","Powerşarj","RST","Shell Recharge","Solarşarj","Tesla Supercharger","Trugo","Tunçmatik","Turuncu","Voltrun","WAT","ZES","Zeplin","efish"],"rows":[
 [8,"ZES - TŞOF Sivrihisar DC",30,39.4375,31.55941,"CCS:12:720","Kurşunlu Mahallesi Ankara-eskişehir Yolu 134. Km Sivrihisar / ESKİŞEHİR"],
 [9,"Ovolt - Büyükağa Petrol",18,38.46383,34.75158,"Type2:1:22","Camikebir Mahallesi Atatürk Caddesi No:56 Kaymaklı Kasabası Merkez / NEVŞEHİR"],
 [12,"Eşarj - Akbatı AVM, Esenyurt",8,41.05568,28.66703,"CCS:7:120;CHAdeMO:1:50;Type2:3:22","Sanayi Mahallesi 1655 Sokağı No:6 Esenyurt / İSTANBUL"],
@@ -1368,7 +1368,6 @@
 [3328,"En Yakıt - Mıstık Usta (Kuzey) - Adana Yönü",7,36.98373,35.86123,"CCS:2:180","Çiftlikler Mahallesi 1 Sokağı Şanlıurfa Adana Otoyolu Merkez Ceyhan / ADANA"],
 [3329,"Lumicle - 55-Çarşamba-Irmaksırtı-Arı",11,41.2306,36.58016,"CCS:2:120","Dikbıyık Mahallesi Samsun Ordu Karayolu Caddesi No:1 Kavlağan Irmaksırtı Çarşamba / SAMSUN"],
 [3330,"Eşarj - Kürşat Zeytin Evi, Balıkesir",8,39.28761,26.70678,"CCS:4:120","Küçükköy Mahallesi Çanakkale Yolu E87 Caddesi Ayvalık / BALIKESİR"],
-[3332,"Otojet - Cihan Oto",15,39.88438,32.81152,"CCS:2:150;Type2:1:22","Konya Yolu Mahallesi Fen Lisesi Kavşağı Caddesi No:208 Çankaya / ANKARA"],
 [3334,"En Yakıt - Mıstık Usta (Güney) - Gaziantep Yönü",7,36.98208,35.85979,"CCS:2:180","Çiftlikler Mahallesi 1 Sokağı Adana Şanlıurfa Otoyolu Merkez Ceyhan / ADANA"],
 [3340,"Lumicle - 35-Menemen-Yıldırım-Helezon",11,38.67648,27.01766,"CCS:2:120;Type2:4:22","Yıldırım Mahallesi 35 Sokağı No:64 Menemen / İZMİR"],
 [3355,"Otojet - Özaydın Petrol",15,37.91939,28.34473,"CCS:2:150","Yeşil Mahallesi Nazilli / AYDIN"],
@@ -2963,7 +2962,7 @@
 [8622,"Eşarj - Enerjisa (Toroslar) Kozan, Adana",8,37.44967,35.80919,"CCS:2:120","Cumhuriyet Mahallesi Şehit Hakan Koçak Sokağı No:4 Kozan / ADANA"],
 [8623,"Eşarj - Enerjisa Başkent Elektrik Dağıtım O.M., Çankırı",8,40.59245,33.60886,"CCS:2:120","Abdulhalik Renda Mahallesi İstiklal Caddesi Merkez / ÇANKIRI"],
 [8624,"Eşarj - Enerjisa Başkent Elektrik Dağıtım O.M., Kırıkkale",8,39.83123,33.49548,"CCS:2:120","Yenimahalle Mahallesi Hasan Polatkan Caddesi No:58 Merkez / KIRIKKALE"],
-[8625,"Eşarj - Gizerler AVM, Adana",8,36.99291,35.3246,"CCS:2:90","Çınarlı Mahallesi 61012 Sokağı No:5/B Seyhan / ADANA"],
+[8625,"Eşarj - Gizerler AVM, Adana",8,36.99291,35.3246,"CCS:4:120","Çınarlı Mahallesi 61012 Sokağı No:5/B Seyhan / ADANA"],
 [8626,"Eşarj - Liv Hospital, Ankara",8,39.91161,32.85653,"CCS:2:180","Kavaklıdere Mahallesi Bestekar Caddesi No:8 Çankaya / ANKARA"],
 [8627,"Eşarj - Toyota Plaza Toymar, Kahramanmaraş",8,37.56323,36.94486,"CCS:2:150;Type2:1:22","Mehmet Akif Mahallesi No:99/A Dulkadiroğlu / KAHRAMANMARAŞ"],
 [8628,"Eşarj - Yağan Yem San., Mersin",8,36.97033,34.9487,"CCS:2:120;Type2:1:22","Yarbay Şemsettin Mahallesi No:194/A Tarsus / MERSİN"],
@@ -3382,7 +3381,6 @@
 [9923,"WAT - Divan Kuruçeşme",29,41.06242,29.0391,"Type2:3:22","Kuruçeşme Mahallesi Kuruçeşme Caddesi No:61/A Beşiktaş / İSTANBUL"],
 [9930,"Zeplin Panorama Mermer",31,37.39379,29.93191,"CCS:2:60;Type2:7:20","Eşeler Mahallesi Yeşilova Caddesi No:19 Karamanlı / BURDUR"],
 [9931,"Zeplin Özel Fuar Hastanesi",31,38.76533,30.56914,"Type2:2:22","Yenice Mahallesi 1231 Sokağı No:2 Fuar Hastanesi Sitesi Merkez / AFYONKARAHİSAR"],
-[9932,"Zeplin Sivas",31,39.74744,37.01101,"Type2:1:7","Örtülüpınar Mahallesi Evliya Caddesi No:11 /ARAL Merkez / SİVAS"],
 [9934,"Zeplin Meeting Point",31,40.91191,29.19487,"CCS:2:60","Soğanlık Yeni Mahallesi Soğanlık D100 Yanyol Caddesi No:42 Kartal / İSTANBUL"],
 [9936,"Astorşarj İyaşpark AVM",1,37.78231,30.5446,"CCS:2:300","Bahçelievler Mahallesi Ertokuş Caddesi No:3 Merkez / ISPARTA"],
 [9937,"Astorşarj İyaş Bulvar AVM",1,37.7986,30.53863,"CCS:2:300","Çünür Mahallesi Merkez / ISPARTA"],
@@ -4752,7 +4750,6 @@
 [13771,"ZES - Kariaport AVM",30,37.16503,27.59002,"CCS:4:160","Meşelik Mahallesi Milas Bodrum Yolu Caddesi No:144-2 Milas / MUĞLA"],
 [13777,"Powerşarj - Turyapı Boğaziçi Sarıyer Evleri",20,41.19397,29.04833,"CCS:2:180;Type2:5:22","Zekeriyaköy Mahallesi Yediveren Sokağı No:46 Sarıyer / İSTANBUL"],
 [13778,"D-Charge - Vosmer Gaziemir - Volkswagen",5,38.31324,27.14261,"CCS:2:180;Type2:1:22","Dokuz Eylül Mahallesi Akçay Caddesi No:253 Gaziemir / İZMİR"],
-[13784,"Zeplin Başiskele Şahintürk",31,40.72747,30.00063,"Type2:1:22","Ovacık Mahallesi Çuhane Caddesi No:239 /1 Başiskele / KOCAELİ"],
 [13785,"Trugo - Askoç Dinlenme Tesisleri Adana Yönü",25,37.05637,37.54165,"CCS:4:180","Küllü Mahallesi No:43/1 Şehitkamil / GAZİANTEP"],
 [13786,"Trugo - Askoç Dinlenme Tesisleri Şanlıurfa Yönü",25,37.05439,37.54213,"CCS:2:180","Küllü Mahallesi No:37/1 Şehitkamil / GAZİANTEP"],
 [13794,"Voltrun - Granada Luxury Beach",28,36.62143,31.76739,"Type2:1:22","Avsallar Mahallesi İncekum Caddesi No:72 Alanya / ANTALYA"],
@@ -8638,5 +8635,6 @@
 [24803,"Aksa - 3. İstanbul Moda Evleri",0,41.12581,28.78735,"CCS:4:160","Başakşehir Mahallesi No:7A Başakşehir / İSTANBUL"],
 [24806,"Trugo - Kekliktepe İş Merkezi",25,38.63147,39.25585,"CCS:2:180","Yeşilkuşak Mahallesi Diyarbakır Elazığ Yolu Caddesi No:180 Akçakiraz Merkez / ELAZIĞ"],
 [24822,"Tunçmatik - Crystal Kaymaklı",26,38.46321,34.74968,"Type2:2:22","Herikli Mahallesi Belediye Caddesi Bekirağa Sokağı No:114 Kaymaklı Merkez / NEVŞEHİR"],
-[24845,"Otowatt - Forum Bornova Evleri",17,38.44291,27.20498,"CCS:2:40","Yeşilova Mahallesi 4032/6 Sokağı Bornova / İZMİR"]
+[24845,"Otowatt - Forum Bornova Evleri",17,38.44291,27.20498,"CCS:2:40","Yeşilova Mahallesi 4032/6 Sokağı Bornova / İZMİR"],
+[24873,"Zeplin Acıgöl Dinlenme Tesisi",31,37.8286,29.55835,"CCS:2:80","Başçeşme Mahallesi Başçeşme Sokağı No:127 Bozkurt / DENİZLİ"]
 ]}
